@@ -255,6 +255,22 @@ The extension is listed in the VS Code Marketplace as **CodeZero** (the email ca
 - [ ] Confirm the public GitHub repository contains source and documentation but no credentials.
 - [ ] Be prepared to explain the auth middleware, role checks, validation, status workflow, indexes and tests.
 
+
+## Application Screenshots
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/student-dashboard.png)
+
+### Staff Dashboard
+![Staff Dashboard](docs/screenshots/staff-dashboard.png)
+
+### Request Details and Management
+![Request Details](docs/screenshots/request-details.png)
+
+### My Requests
+![My Requests](docs/screenshots/my-requests.png)
+
+
 ## Author
 
 **V. P. Mithramoorthy**  
